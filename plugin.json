@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aisles-womens-clothing",
+  "version": "1.0.5",
+  "description": "Aisles Women's Clothing: women's clothing in stock and prices across stores, through the site's MCP server (https://aislesinventory-womens-clothing.com/mcp) and the aisles-womens-clothing CLI. Read-only, no key.",
+  "author": {
+    "name": "Aisles Inc.",
+    "url": "https://aislesinventory-womens-clothing.com"
+  },
+  "homepage": "https://aislesinventory-womens-clothing.com/developers",
+  "repository": "https://github.com/aislesinventory/aislesinventory-womens-clothing",
+  "license": "MIT",
+  "keywords": [
+    "aisles-womens-clothing",
+    "aisles",
+    "in-stock",
+    "shopping",
+    "mcp"
+  ]
+}
